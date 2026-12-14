@@ -1,20 +1,14 @@
-﻿# Core
-streamlit==1.31.0
-python-dotenv==1.0.0
+# Interface
+streamlit>=1.31
+plotly>=5.18
+pillow>=10.0
+pandas>=2.0
 
 # LLM
-openai==1.12.0
+groq>=0.9
+requests>=2.31
+python-dotenv>=1.0
 
-# Data validation
-pydantic==2.6.1
-
-# Privacy & NLP
-regex==2023.12.25
-
-# Utils
-python-dateutil==2.8.2
-requests==2.31.0
-
-# Optional (à décommenter si besoin)
-# spacy==3.7.2  # Pour NER avancé
-# presidio-analyzer==2.2.33  # Pour PII detection avancée
+# Modèles de données et export
+pydantic>=2.6
+fpdf2>=2.7
